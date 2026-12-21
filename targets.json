@@ -1,0 +1,4 @@
+[
+  { "id": "app", "name": "Web-App", "url": "https://docuflow.berlin/login" },
+  { "id": "api", "name": "API, Datenbank und Warteschlange", "url": "https://api.docuflow.berlin/api/health" }
+]
